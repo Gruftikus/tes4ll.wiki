@@ -2,3 +2,8 @@ Tes4ll is based on the game-independent [Landscape and Heightmap Editing Tool an
 
 This wiki contains only the specific commands for the TES-games.
 
+## TES-Commands
+
+* [`ParseModList`](wiki/ParseModList)
+* [`ImportMapFromModList`](wiki/ImportMapFromModList)
+* [`ExportMeshToNif`](wiki/ExportMeshToNif)
