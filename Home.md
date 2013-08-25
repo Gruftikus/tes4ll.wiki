@@ -1,6 +1,11 @@
 
-
 ## The command line of the executable
+
+`tex4ll.exe flag1 flag2 ... [-l modlist] [-w worldspace] batchfile.mpb`
+
+The flags are used in the batch file (see link below). The section in the batch file must start with [tes4ll]. The option `-l` and `-w` can also be replaced by using the batch values `_modlist` and `_worldspace`. In addition, `_worldspaceid` can be set for the proper file name of the meshes.
+
+The name of the batch file `batchfile.mpb` can be replaced by the key word `stdin` to read from the command line.
 
 ## TES-specific scripts commands
 
