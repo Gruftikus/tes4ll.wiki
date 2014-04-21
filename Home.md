@@ -1,4 +1,3 @@
-
 ## The command line of the executable
 
 `tex4ll.exe flag1 flag2 ... [-l modlist] [-w worldspace] batchfile.mpb`
@@ -16,3 +15,4 @@ This wiki contains only the specific commands for the TES-games.
 * [`ParseModList`](wiki/ParseModList)
 * [`ImportMapFromModList`](wiki/ImportMapFromModList)
 * [`ExportMeshToNif`](wiki/ExportMeshToNif)
+* [`BsaIterator`](wiki/BsaIterator)
