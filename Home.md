@@ -1,3 +1,15 @@
+## Installation
+
+In order to compile `tes4ll`, you first need the `lltool`. Get it via github, and put it into the same working directory as `tes4ll` (e.g. Documents\Github). `lltool` needs some other externals. Try to compile and test `lltool` first.
+
+You also need libBSA and niflib. Both can be cloned from my forks. libBSA needs also boost. Get boost, put it into the same working directory as `tes4ll` and `lltool`, and compile it via:
+
+``
+
+or, if you have multiple MSVS installations, via (e.g.):
+
+``
+
 ## The command line of the executable
 
 `tex4ll.exe flag1 flag2 ... [-l modlist] [-w worldspace] batchfile.mpb`
