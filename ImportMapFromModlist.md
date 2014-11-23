@@ -12,6 +12,10 @@ Creates a map and fills the content using the `$_modlist` (the esp/esm files).
 * `-water` [optional, default=`_watermap`]: the name of the map of the water plane.
 * `-dimX`, `-dimY` [optional]: reduces the map to x*y cells.
 
+# Global variables 
+
+* `_x1`, `_x2`, `_y1`, `_y2`: coordinates of the current selection, will be redefined
+
 ### Comments.
 
 Oblivion uses a cell grid. Each of the cells covers 4096x4096 game units and 32x32 height points. Moreover, 32x32 cells define a "quad".
