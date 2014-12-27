@@ -15,6 +15,7 @@ Creates a map and fills the content using the `$_modlist` (the esp/esm files).
 # Global variables 
 
 * `_x1`, `_x2`, `_y1`, `_y2`: coordinates of the current selection, will be redefined
+* `_nquads`: Number of quads of the map
 
 ### Comments.
 
