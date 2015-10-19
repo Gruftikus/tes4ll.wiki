@@ -12,4 +12,4 @@ Creates a BSMultiBoundNode NIF object, and attaches the mesh as a child.
 
 ## Global variables
 
-* `-_nif_version`: the NIF version
+* `_nif_version`: the NIF version
