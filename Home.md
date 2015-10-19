@@ -27,4 +27,5 @@ This wiki contains only the specific commands for the TES-games.
 * [`ParseModList`](wiki/ParseModList)
 * [`ImportMapFromModList`](wiki/ImportMapFromModList)
 * [`ExportMeshToNif`](wiki/ExportMeshToNif)
+* [`ExportBS`](wiki/ExportBS)
 * [`BsaIterator`](wiki/BsaIterator)
