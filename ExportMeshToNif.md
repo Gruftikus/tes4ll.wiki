@@ -8,6 +8,14 @@ The syntax is identical to [`ExportMeshToObj`](https://github.com/Gruftikus/llto
 
 * `-useshapes`: Uses shapes and not strips (faster in generation).
 * `-makeninode`: Makes a new NiNode (see below)
+* `-addgeometrydata`: Adds the NIF object NiAdditionalGeometryData
+
+### Values
+
+* `-texset1`: color map filename
+* `-texset2`: normal map filename
+
+If texset1/2 are used, the object BSShaderPPLightingProperty and BSShaderTextureSet are filled
 
 ## Multiple meshes support
 
