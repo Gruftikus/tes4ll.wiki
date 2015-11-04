@@ -9,6 +9,7 @@ The syntax is identical to [`ExportMeshToObj`](https://github.com/Gruftikus/llto
 * `-useshapes`: Uses shapes and not strips (faster in generation).
 * `-makeninode`: Makes a new NiNode (see below)
 * `-addgeometrydata`: Adds the NIF object NiAdditionalGeometryData
+* `-no_uv`: No uv structure
 
 ### Values
 
