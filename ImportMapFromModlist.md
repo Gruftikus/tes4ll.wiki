@@ -5,12 +5,14 @@ Creates a map and fills the content using the `$_modlist` (the esp/esm files).
 ### Boolean
 
 * `-center`: centers the reduced map (if `-dimX` or `-dimY` is used)
+* `-autooffset`: calculates the offset for the quad origin by the lower left corner.
 
 ### Values
 
 * `-name` [optional, default=`_heightmap`]: the name of the height map.
 * `-water` [optional, default=`_watermap`]: the name of the map of the water plane.
 * `-dimX`, `-dimY` [optional]: reduces the map to x*y cells.
+* `-quadoffsetx`, `-quadoffsety` [optional]: shifts the quad origin (by default at 0,0) to this position.
 
 # Global variables 
 
