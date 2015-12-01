@@ -29,3 +29,4 @@ This wiki contains only the specific commands for the TES-games.
 * [`ExportMeshToNif`](wiki/ExportMeshToNif)
 * [`ExportBS`](wiki/ExportBS)
 * [`BsaIterator`](wiki/BsaIterator)
+* [`ReadLodSettings`](wiki/ReadLodSettings)
