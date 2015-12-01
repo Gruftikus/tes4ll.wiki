@@ -6,7 +6,7 @@ Creates a map and fills the content using the `$_modlist` (the esp/esm files).
 
 * `-center`: centers the reduced map (if `-dimX` or `-dimY` is used)
 * `-autooffset`: calculates the offset for the quad origin by the lower left corner.
-* `-readwaterheight`: reads the water height from WRLD record and used it instead of `$_waterdefaultheigt`
+* `-readwaterheight`: reads the water height from WRLD record and used it instead of `$_waterdefaultheight`
 
 ### Values
 
