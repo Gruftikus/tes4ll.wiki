@@ -13,6 +13,7 @@ Creates a map and fills the content using the `$_modlist` (the esp/esm files).
 * `-water` [optional, default=`_watermap`]: the name of the map of the water plane.
 * `-dimX`, `-dimY` [optional]: reduces the map to x*y cells.
 * `-quadoffsetx`, `-quadoffsety` [optional]: shifts the quad origin (by default at 0,0) to this position.
+* `-x1`, `-x2`, `-y1`, `-y2` [optional]: Coordinates of the map, a crop is done on this area
 
 # Global variables 
 
