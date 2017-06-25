@@ -4,11 +4,13 @@ Creates a BSMultiBoundNode NIF object, and attaches the mesh as a child.
 
 ### Boolean
 
-* `-writeonly`: Closes the file, and removes the BSMultiBoundNode object
+* `-writeonly`: Closes the file, and removes the BSMultiBoundNode root object
+* `-makelocalbsnode`: Makes a new BSMultiBoundNode (as a child of root)
+* `-makebound`: Adds a BSMultiBound and BSMultiBoundAABB
 
 ### Values
 
-* `-transx`, `-transy`, `-transz`: makes a local transformation, and sets the translation vector in the NIF structure
+* `-loc_transx`, `-loc_transy`, `-loc_transz`: makes a local transformation, and sets the translation vector in the NIF structure
 
 ## Global variables
 
